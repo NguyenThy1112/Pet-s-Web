@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Phụ kiện</title>
+    <link rel='stylesheet' type='text/css' media='screen' href='thy_phukien/thy_style.css'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        li{
+            list-style: none;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+            display: block; 
+            height: 100%; 
+        }
+        .slider{
+            padding: 20px 0;
+        }
+        .slider-container{
+            display: flex;
+            justify-content: space-between;
+        }
+        .slider-container-left{
+            width: 65%;
+        }
+        .slider-container-left-top{
+            width: 100%;
+            height: 300px;
+            position: relative;
+            overflow: hidden;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+        }
+        .slider-container-left-top:hover i{
+            opacity: 1;
+        }
+        .slider-img-track {
+            display: flex; 
+            width: 600%; 
+            height: 100%;
+            transition: transform 0.3s ease-in-out;
+        }
+        .slider-img-item {
+            min-width: 16.6666%; 
+            height: 100%;
+        }
+        .slider-img-item img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .slider-container-left-bottom{
+            display: flex;
+            justify-content: space-between;
+            border: 1px solid #ddd;
+            border-top: none;
+            border-radius: 5px;
+            height: 50px;
+            padding-left: 0;
+            margin-left: 0;
+        }
+        .slider-nav-item{
+            width: 20%;
+            text-align: center;
+            line-height: 50px; 
+            cursor: pointer;
+            height: 100%;
+            position: relative;
+            box-sizing: border-box; 
+            font-size: 14px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: border-top 0.2s ease;
+        }
+        .slider-nav-item:not(:last-child):after{
+            content: "";
+            position: absolute;
+            top: 50%;
+            right: 0;
+            transform: translateY(-50%);
+            height: 70%;
+            width: 1px;
+            background-color: #ddd;
+        }
+        .slider-nav-item.active{
+            border-top: 4px solid pink;
+            font-weight: bold;
+        }
+        .slider-container-left-top-icon{
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            padding: 0 10px;
+            z-index: 10; 
+        }
+        .slider-container-left-top-icon i{
+            font-size: 30px; 
+            color: white;
+            cursor: pointer;
+            padding: 5px;
+            background-color: rgba(0,0,0,0.5);
+            border-radius: 5px;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        .slider-container-right{
+            width: 35%;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 10px; 
+            gap: 10px; 
+            align-content: flex-start;
+        }
+        .slider-container-right li{
+            width: calc(50% - 5px); 
+            text-align: center;
+        }
+        .slider-container-right li img{
+            width: 100%; 
+            height: 170px; 
+            object-fit: cover;
+            border-radius:5px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="thy_phukien/images_thy/logo.jpg" width="50"></a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a  class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-list-task"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="thy_phukien/thy_phukien.html">PHỤ KIỆN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="Tien_olot_gopy/tien_olot.html">Ổ LÓT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="quynhnhu_thucan/nhu_food.html">THỨC ĂN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nhat_dichvu/nhật-dv.html">DỊCH VỤ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link active" href="#">TRANG CHỦ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="em_dk_dn_lh/lienhe.html">LIÊN HỆ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="em_dk_dn_lh/dangki.html">ĐĂNG KÝ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="Tien_olot_gopy/tien_tranggopy.html">GÓP Ý</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <div id="show"></div>
+                        <a class="nav-link" href="giohang.html">GIỎ HÀNG</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="slider">
+        <div class="container">
+            <div class="slider-container">
+                <div class="slider-container-left">
+                    <div class="slider-container-left-top">
+                        <div class="slider-img-track">
+                            <a href="" class="slider-img-item"><img src="thy_phukien/images_thy/maychomeounnc.webp" alt="Ảnh 1"></a> 
+                            <a href="" class="slider-img-item"><img src="quynhnhu_thucan/images_nhu/patecatBellottamixtuna.webp" alt="Ảnh 2"></a> 
+                            <a href="" class="slider-img-item"><img src="Tien_olot_gopy/images_tien_goc/leugapgon.jpg" alt="Ảnh 3"></a> 
+                            <a href="" class="slider-img-item"><img src="nhat_dichvu/hình/Tắm.jpg" alt="Ảnh 4"></a> 
+                            <a href="" class="slider-img-item"><img src="Tien_olot_gopy/images_tien_goc/talot.jpg" alt="Ảnh 5"></a> 
+                            <a href="" class="slider-img-item clone"><img src="thy_phukien/images_thy/maychomeounnc.webp" alt="Ảnh 1 Clone"></a> 
+                        </div>
+                        <div class="slider-container-left-top-icon">
+                            <i class="bi bi-caret-left-fill" id="left-btn"></i>
+                            <i class="bi bi-caret-right-fill" id="right-btn"></i>
+                        </div>
+                    </div>
+                    <ul class="slider-container-left-bottom">
+                        <li class="slider-nav-item active">Máy uống nước</li>
+                        <li class="slider-nav-item">Pate</li>
+                        <li class="slider-nav-item">Lều</li>
+                        <li class="slider-nav-item">Tiêm</li>
+                        <li class="slider-nav-item">Tả</li>
+                    </ul>
+                </div>
+
+                <div class="slider-container-right">
+                    <li><a href=""><img src="quynhnhu_thucan/images_nhu/foodhatcatroyalct.webp" alt=""></a></li>
+                    <li><a href=""><img src="quynhnhu_thucan/images_nhu/patecatMoochie.webp" alt=""></a></li>
+                    <li><a href=""><img src="quynhnhu_thucan/images_nhu/foodthitsaygooday.webp" alt=""></a></li>
+                    <li><a href=""><img src="thy_phukien/images_thy/trangphucthantai.webp" alt=""></a></li>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="display: flex;">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.tHsJMZtfYNwUaQYEH9myxAHaEE?rs=1&pid=ImgDetMain&o=7&rm=3" height="200" width="500">
+            <img src="https://noithatbluecons.com/wp-content/uploads/2023/02/thiet-ke-pet-shop-co-su-dung-cay-xanh.webp" height="200" width="500">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.k-f7Brw958LT7uwZtrw3CgHaEZ?rs=1&pid=ImgDetMain&o=7&rm=3" height="200" width="288">
+        </div>
+        <h1 style="font-family: cursive;" align="center">WELCOME TO TEN'S PETSHOP</h1>
+    </section>
+    <script>
+        const track = document.querySelector('.slider-img-track');
+        const rightBtn = document.getElementById('right-btn');
+        const leftBtn = document.getElementById('left-btn');
+        const navItems = document.querySelectorAll('.slider-nav-item');
+        const totalActualImages = navItems.length; 
+        const totalTrackItems = totalActualImages + 1; 
+        let currentIndex = 0; 
+        let isTransitioning = false; 
+        const slideUnit = 100 / totalTrackItems; 
+        function updateSlider(animate = true) {
+            const offset = -currentIndex * slideUnit;
+            if (animate) {
+                track.style.transition = 'transform 0.3s ease-in-out';
+            } else {
+                track.style.transition = 'none';
+            }
+            track.style.transform = `translateX(${offset}%)`;
+            navItems.forEach((item, index) => {
+                if (index === currentIndex || (currentIndex === totalActualImages && index === 0)) {
+                    item.classList.add('active');
+                } else {
+                    item.classList.remove('active');
+                }
+            });
+        }
+        track.addEventListener('transitionend', () => {
+            isTransitioning = false;
+            if (currentIndex === totalActualImages) { 
+                currentIndex = 0;
+                updateSlider(false);
+            }
+        });
+        function autoSlide() {
+            if (isTransitioning) return;
+            isTransitioning = true;
+            currentIndex++;
+            updateSlider();
+        }
+        function resetInterval() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(autoSlide, 3000);
+        }
+        let slideInterval = setInterval(autoSlide, 3000); 
+        rightBtn.addEventListener("click", function() {
+            if (isTransitioning) return;
+            isTransitioning = true;
+            currentIndex++;
+            updateSlider();
+            resetInterval(); 
+        });
+        leftBtn.addEventListener("click", function() {
+            if (isTransitioning) return;
+            isTransitioning = true;
+            if (currentIndex === 0) {
+                currentIndex = totalActualImages;
+                updateSlider(false);  
+                setTimeout(() => {
+                    currentIndex--; 
+                    updateSlider(true); 
+                    isTransitioning = false;
+                }, 50); 
+            } else {
+                currentIndex--;
+                updateSlider();
+            }
+            resetInterval(); 
+        });
+        navItems.forEach((item, index) => {
+            item.addEventListener("click", function() {
+                if (isTransitioning || index === currentIndex) return;
+                isTransitioning = true;
+                currentIndex = index; 
+                updateSlider();
+                resetInterval(); 
+            });
+        });
+        updateSlider(false);
+    </script>
+</body>
+</html>

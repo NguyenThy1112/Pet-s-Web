@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đổi Mật Khẩu</title>
+     <link rel='stylesheet' type='text/css' media='screen' href='nhu_style.css'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .nhu_container {
+           	padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            width: 410px;
+            margin: 80px auto; 
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nhu_nhom {
+            margin-bottom: 15px;
+        }
+
+        .nhu_nhan {
+            display: block;
+            color: #555;
+            margin-bottom: 5px;
+        }
+
+        .nhu_input{
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .nhu_button {
+           	width:100%;
+            padding: 10px;
+            background-color: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        .nhu_button:hover {
+            background-color: #5563c1;
+        }
+
+        #nhu_thongbao {
+            text-align: center;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="images_nhu/logo.jpg" width="50"></a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a  class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-list-task"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../thy_phukien/thy_phukien.html">PHỤ KIỆN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../Tien_olot_gopy/tien_olot.html">Ổ LÓT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nhu_food.html">THỨC ĂN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../nhat_dichvu/nhật-dv.html">DỊCH VỤ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../Trangchu.html">TRANG CHỦ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../em_dk_dn_lh/lienhe.html">LIÊN HỆ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link active" href="../em_dk_dn_lh/dangki.html">ĐĂNG KÝ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../Tien_olot_gopy/tien_tranggopy.html">GÓP Ý</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../giohang.html">GIỎ HÀNG</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="nhu_container">
+        <h2 style="text-align:center">Đổi Mật Khẩu</h2>
+        <form id="nhu_doimatkhau">
+            <div class="nhu_nhom">
+                <label for="nhu_matkhaucu" class="nhu_nhan">Mật khẩu cũ</label>
+                <input class="nhu_input"  type="password" id="nhu_matkhaucu" placeholder="Nhập mật khẩu cũ" required>
+            </div>
+
+            <div class="nhu_nhom">
+                <label for="nhu_matkhaumoi" class="nhu_nhan">Mật khẩu mới</label>
+                <input class="nhu_input" type="password" id="nhu_matkhaumoi" placeholder="Nhập mật khẩu mới" required>
+            </div>
+
+            <div class="nhu_nhom">
+                <label for="nhu_xacnhanmatkhaumoi" class="nhu_nhan">Xác nhận mật khẩu mới</label>
+                <input class="nhu_input" type="password" id="nhu_xacnhanmatkhaumoi" placeholder="Nhập lại mật khẩu mới" required>
+            </div>
+
+            <button class="nhu_button" type="submit">Đổi mật khẩu</button>
+            <p id="nhu_thongbao"></p>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("nhu_doimatkhau").addEventListener("submit", function(nhu_event) {
+            nhu_event.preventDefault();
+
+            const nhu_matkhaucu_nhap = document.getElementById("nhu_matkhaucu").value;
+            const nhu_matkhaumoi_nhap = document.getElementById("nhu_matkhaumoi").value;
+            const nhu_xacnhanmatkhaumoi_nhap = document.getElementById("nhu_xacnhanmatkhaumoi").value;
+            const nhu_thongbao = document.getElementById("nhu_thongbao");
+
+            // Mật khẩu cũ thực tế,giả lập
+            const nhu_matkhaucuthucte = "123456";
+
+            if (nhu_matkhaucu_nhap !== nhu_matkhaucuthucte) {
+                nhu_thongbao.style.color = "red";
+                nhu_thongbao.textContent = "Mật khẩu cũ không đúng!";
+                return;
+            }
+
+            if (nhu_matkhaumoi_nhap.length < 6) {
+                nhu_thongbao.style.color = "red";
+                nhu_thongbao.textContent = "Mật khẩu mới phải ít nhất 6 ký tự!";
+                return;
+            }
+
+            // So sánh mật khẩu mới với mật khẩu cũ thực tế
+            if (nhu_matkhaumoi_nhap === nhu_matkhaucuthucte) {
+                nhu_thongbao.style.color = "red";
+                nhu_thongbao.textContent = "Mật khẩu mới không được giống mật khẩu cũ!";
+                return;
+            }
+
+            if (nhu_matkhaumoi_nhap !== nhu_xacnhanmatkhaumoi_nhap) {
+                nhu_thongbao.style.color = "red";
+                nhu_thongbao.textContent = "Mật khẩu xác nhận không khớp!";
+                return;
+            }
+
+            nhu_thongbao.style.color = "green";
+            nhu_thongbao.textContent = "Đổi mật khẩu thành công!";
+            document.getElementById("nhu_doimatkhau").reset();
+        });
+    </script>
+</body>
+</html>

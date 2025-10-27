@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chụp ảnh và quay video</title>
+    <link rel='stylesheet' type='text/css' media='screen' href='vd.css'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="hình/logo.jpg" width="50"></a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a  class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-list-task"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../thy_phukien/thy_phukien.html">PHỤ KIỆN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../Tien_olot_gopy/tien_olot.html">Ổ LÓT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../quynhnhu_thucan/nhu_food.html">THỨC ĂN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nhật-dv.html">DỊCH VỤ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../Trangchu.html">TRANG CHỦ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../em_dk_dn_lh/lienhe.html">LIÊN HỆ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../em_dk_dn_lh/dangki.html">ĐĂNG KÝ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../Tien_olot_gopy/tien_tranggopy.html">GÓP Ý</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../giohang.html">GIỎ HÀNG</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div id="thy_main">
+            <div>
+                <div class="thy_hinhcot">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIJzNV3oGT418ULUlgnHiSoFKfNGHYPBs9og&s" height="200">
+                    <img src="https://petshopsaigon.vn/wp-content/uploads/2019/08/pet-shop-sai-gon-2.jpg" height="200">
+                    <img src="https://img.pikbest.com/templates/20250518/pet-grooming-and-dog-walking-service-post-pet-shop-website-banner-template_11719502.jpg!f305cw" height="300">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_VZGq2p30XLXLnJUQmiCmud66ejQJGP44BA&s" height="200">
+                </div>
+            </div>
+            <div></div>
+            <div class="thy_chitietthantai">
+                <h1 style="text-align: center;" id="name">Chụp ảnh và quay video</h1>
+                <div class="thy_star_in_detail">
+                    <img src="https://dejpknyizje2n.cloudfront.net/media/carstickers/versions/wide-golden-star-sticker-uc870-x450.png" width="20">
+                    4.9 | 1.8k đánh giá| 2.1k đã bán
+                </div>
+                <div class="thy_price" id="the_price_in_detail"><b id="cost">$4</b><span>$8</span></div>
+                <div class="thy_cot_mota">
+                    <img src="data:image/jpeg;base64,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" width="500" height="500">
+                    <ul style="font-size: larger;line-height: 50px;">
+                        <hr width="85%">
+                        <div class="thy_add_cart_in_detail"><button onclick="addtocart(this)"><img src="images/32x32/shopping_cart.png"></button></div>
+                        <hr width="85%">
+                        <h3>Mô tả sản phẩm: </h3>
+                        <li><b>Đối tượng sử dụng: </b>Phù hợp cho thú cưng mọi lứa tuổi</li>
+                        <li><p style="line-height: 25px;"><b>Quy trình: </b>Chụp bộ ảnh nghệ thuật, sự kiện, hoặc video kỷ niệm cho thú cưng</p></li>
+                    </ul>
+                </div>
+                <hr width="80%" style="margin-left:100px">
+                <p align="center">Chia sẻ với bạn bè qua:</p>
+                <div align="center">
+                    <img src="images/32x32/facebook.png">
+                    <img src="images/32x32/yahoo.png">
+                    <img src="images/32x32/youtube.png">
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <script src="../giohang.js"></script>
+</body>
+</html>

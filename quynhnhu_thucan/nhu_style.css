@@ -1,0 +1,143 @@
+@media screen {
+    #thy_main{
+        display: grid;
+        grid-template-columns: 300px 50px 700px;
+    }
+    .thy_hinhcot img{
+        border-radius: 10px;
+        margin-top:10px;
+    }
+    .thy_sanpham{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        gap: 30px;
+        padding-top:10px;
+    }
+    #thy_cardheader{
+        background-color: rgba(236, 150, 150, 0.467);
+        text-align: center;
+        position: relative;
+    }
+    .thy_price{
+        font-size:2.5rem ;
+    }
+    .thy_price span{
+        font-weight: lighter;
+        font-size: 1.5rem;
+        color: grey;
+        text-decoration: line-through;
+    }
+    .thy_sanpham a{
+        text-decoration: none;
+    }
+    #thy_img:hover{
+        transform: scale(1.02);
+        border-radius: 10px;
+    }
+    .thy_add_cart button{
+        border-radius: 10px;
+        background-color: rgba(219, 26, 26, 0.467);
+        border: none;
+        float:right;
+    }
+    .thy_add_cart button:hover{
+        background-color: black;
+    }
+    .thy_new{
+        position:absolute;
+        right:0px;
+        top:0px;
+    }
+    .thy_percent_off{
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+    .thy_star{
+        position: absolute;
+        display: flex;
+        left: 1px;
+        bottom:5px;
+    }
+    .navbar-brand img{
+        border-radius: 50%;
+    }
+    #thy_menu a{
+        width: 150px;
+        text-align: center;
+        cursor: pointer;
+        padding:6px 0;
+        height: 100%;
+        position: relative;
+    }
+    #thy_menu a:before{
+        display: block;
+        content: "";
+        position: absolute;
+        line-height: 38px;
+        height: 70%;
+        width: 1px;
+        background-color: #ddd;
+    }
+    #thy_menu a:hover{
+    border-bottom: 3px solid pink;
+    border-spacing: 2px;
+    }
+    /* #navbarSupportedContent li{
+        padding-left: 20px;
+    } */
+    .thy_chitietthantai{
+        margin-top: 10px;
+        width: 1000px;
+        height: 900px;
+        border: 2px solid rgb(0, 0, 0);
+        position: relative;
+        border-radius: 15px;
+    }
+    .thy_chitietthantai div > img{
+        /* position: absolute;
+        top:150px;
+        left: 0; */
+        border-radius: 0 10px 10px 0;
+    }
+    h1{
+        padding-top:10px;
+    }
+    /* h1 span{
+        color:rgb(255, 171, 220);
+    } */
+    .thy_star_in_detail{
+        display:flex;
+        font-weight: bold;
+        padding-top:20px;
+    }
+    .nav-link.active{
+        border-bottom: 3px solid pink;
+    }
+    #the_price_in_detail{
+        position:absolute;
+        right:200px;
+    }
+    .thy_cot_mota{
+        margin-top:50px;
+        display:grid;
+        grid-template-columns: 500px 500px;
+    }
+    .thy_add_cart_in_detail button{
+        border-radius: 10px;
+        background-color: rgba(219, 26, 26, 0.467);
+        border: none;
+        width:400px;
+    }
+    .thy_add_cart_in_detail button:hover{
+        background-color: black;
+    }
+    .container{
+        max-width:1200px;
+        width:100%;
+        margin:0 auto;
+        padding: 0 20px;
+        box-sizing:border-box;
+    }
+}
+    

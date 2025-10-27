@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel='stylesheet' type='text/css' media='screen' href='thy_style.css'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Đăng nhập</title>
+    <style>
+        .form-control{
+            border-radius:10px;
+            border-color:black;
+        }
+        .form-control:hover{
+            border-color:rgb(23, 139, 227);
+            transform: scale(1.01);
+            transition: all 0.5s;
+        }
+        .form-label{
+            font-size:16px;
+        }
+        .container{
+           
+            justify-items: center;
+            margin-top:100px;
+            border:2px solid black;
+            border-color: rgb(0, 0, 0);
+            border-radius: 15px;
+            
+        }
+        @media (min-width:1200px){
+            .container{
+               width:fit-content;
+               height:430px;
+            }
+            .form-control{
+                width:970px;
+            }
+
+        }
+        .btn-primary:hover{
+            transform: scale(1.01);
+            transition: all 0.5s;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="IMGS/logo.jpg" width="50"></a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a  class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-list-task"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../thy_phukien/thy_phukien.html">PHỤ KIỆN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../Tien_olot_gopy/tien_olot.html">Ổ LÓT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../quynhnhu_thucan/nhu_food.html">THỨC ĂN</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../nhat_dichvu/dịch vụ bà banner/nhật-dv.html">DỊCH VỤ</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../Trangchu.html">TRANG CHỦ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../em_dk_dn_lh/lienhe.html">LIÊN HỆ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link active" href="../em_dk_dn_lh/dangki.html">ĐĂNG KÝ</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../Tien_olot_gopy/tien_tranggopy.html">GÓP Ý</a>
+                    </li>
+                    <li class="nav-item" id="thy_menu">
+                        <a class="nav-link" href="../giohang.html">GIỎ HÀNG</a>
+                    </li>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <h1 style="text-align: center;" >Đăng nhập</h1>
+        <div class="form">
+        <label for="inputusername" class="form-label"><b>Username</b></label><br>
+        <input type="text" class="form-control" id="inputusername" placeholder="Nhập tên đăng nhập">
+        <br>
+        <label for="inputemail" class="form-label"><b>Email</b></label><br>
+        <input type="text" class="form-control" id="inputemail" placeholder="Nhập email của bạn">
+        <br>
+        <label for="inputpassword" class="form-label"><b>Mật khẩu</b></label><br>
+        <input type="password" class="form-control" id="inputpassword" placeholder="Nhập mật khẩu">
+        <br>
+        <input type="checkbox" name="ghinho" value="remember"> Ghi nhớ
+        <a href="../quynhnhu_thucan/nhu_doimatkhau.html">Bạn quên mật khẩu?</a>
+        <br>
+        <a href="#"><button class="btn btn-primary">Đăng nhập</button> </a>
+        </div>
+    </div>
+    
+</body>
+</html>
+
